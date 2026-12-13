@@ -1,4 +1,3 @@
-
 # Testowanie oprogramowania – pytania na egzamin ustny
 
 ## 1. Czym jest testowanie oprogramowania i jakie są jego cele?
